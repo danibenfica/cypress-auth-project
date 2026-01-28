@@ -1,0 +1,14 @@
+name: Cypress Tests Api
+on: 
+  pull_request:
+    branches: [master]
+
+jobs:
+  cypress-tests-api:
+    runs-on: ubuntu-latest
+    
+    steps: 
+        - name: Clonar o projeto
+          uses: actions/checkout@v6
+        - name: Cypress run
+          uses: cypress-io/github-action@v7
